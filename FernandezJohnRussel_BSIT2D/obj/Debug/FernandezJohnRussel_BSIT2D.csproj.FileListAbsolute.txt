@@ -1,0 +1,7 @@
+C:\Users\1\Downloads\OS_ACTIVITY\FernandezJohnRussel_BSIT2D\FernandezJohnRussel_BSIT2D\obj\Debug\FernandezJohnRussel_BSIT2D.csproj.AssemblyReference.cache
+C:\Users\1\Downloads\OS_ACTIVITY\FernandezJohnRussel_BSIT2D\FernandezJohnRussel_BSIT2D\obj\Debug\FernandezJohnRussel_BSIT2D.csproj.CoreCompileInputs.cache
+C:\Users\1\Downloads\OS_ACTIVITY\FernandezJohnRussel_BSIT2D\FernandezJohnRussel_BSIT2D\bin\Debug\FernandezJohnRussel_BSIT2D.exe.config
+C:\Users\1\Downloads\OS_ACTIVITY\FernandezJohnRussel_BSIT2D\FernandezJohnRussel_BSIT2D\bin\Debug\FernandezJohnRussel_BSIT2D.exe
+C:\Users\1\Downloads\OS_ACTIVITY\FernandezJohnRussel_BSIT2D\FernandezJohnRussel_BSIT2D\bin\Debug\FernandezJohnRussel_BSIT2D.pdb
+C:\Users\1\Downloads\OS_ACTIVITY\FernandezJohnRussel_BSIT2D\FernandezJohnRussel_BSIT2D\obj\Debug\FernandezJohnRussel_BSIT2D.exe
+C:\Users\1\Downloads\OS_ACTIVITY\FernandezJohnRussel_BSIT2D\FernandezJohnRussel_BSIT2D\obj\Debug\FernandezJohnRussel_BSIT2D.pdb
